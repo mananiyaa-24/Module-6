@@ -24,8 +24,13 @@ To write a Python program that demonstrates **operator overloading** by overload
 
 ---
 
-## 💻 Program
+## 💻 Program:
+<img width="582" height="350" alt="image" src="https://github.com/user-attachments/assets/4203a0d6-a373-4285-a90d-648e1fe68b67" />
 
-## Output
 
-## Result
+## Output:
+<img width="297" height="69" alt="image" src="https://github.com/user-attachments/assets/33d40c5f-d427-4d38-a0cf-9bcef145ec42" />
+
+
+## Result:
+Thus, the Python program to demonstrate operator overloading by overloading the less than (<) operator using a custom class was written and executed successfully
