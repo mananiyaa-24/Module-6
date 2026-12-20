@@ -13,8 +13,14 @@ To write a Python program that demonstrates class inheritance by creating a pare
 6. Within the loop, call the `type()` method using the loop variable.
 7. Output will demonstrate method overriding: printing `"fish"` and `"shark"` accordingly.
 
-## 💻 PROGRAM:
+## 💻 PROGRAM
+<img width="550" height="330" alt="image" src="https://github.com/user-attachments/assets/22c08a85-2d1e-468e-8188-3d2d34e70d00" />
 
-## OUTPUT
 
-## RESULT
+## OUTPUT:
+<img width="222" height="90" alt="image" src="https://github.com/user-attachments/assets/5541f803-b893-4b1f-9130-fd410e3b71b9" />
+
+
+## RESULT:
+
+Thus, the Python program to demonstrate inheritance and method overriding using the parent class Fish and the child class Shark was written and executed successfully.
